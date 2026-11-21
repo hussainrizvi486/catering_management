@@ -226,7 +226,7 @@ app_license = "mit"
 
 # Request Events
 # ----------------
-# before_request = ["catering_management.utils.before_request"]
+before_request = ["catering_management.utils.before_request"]
 # after_request = ["catering_management.utils.after_request"]
 
 # Job Events
