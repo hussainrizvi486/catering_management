@@ -61,7 +61,7 @@ app_license = "mit"
 # Svg Icons
 # ------------------
 # include app icons in desk
-# app_include_icons = "catering_management/public/icons.svg"
+# app_include_icons = "catering_management/public/images/logo.png"
 
 # Home Pages
 # ----------
@@ -92,11 +92,20 @@ app_license = "mit"
 # 	"filters": "catering_management.utils.jinja_filters"
 # }
 
+# Fixtures
+# --------
+
+fixtures = [
+	{"dt": "Workspace", "filters": [["name", "=", "Sajid Pakwan Center"]]},
+	{"dt": "Workspace Sidebar", "filters": [["name", "=", "Sajid Pakwan Center"]]},
+	{"dt": "Desktop Icon", "filters": [["name", "=", "Sajid Pakwan Center"]]},
+]
+
 # Installation
 # ------------
 
 # before_install = "catering_management.install.before_install"
-# after_install = "catering_management.install.after_install"
+after_install = "catering_management.after_install.after_install"
 
 # Uninstallation
 # ------------
