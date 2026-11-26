@@ -27,7 +27,7 @@ add_to_apps_screen = [
         "name": "catering_management",
         "title": "Sajid Pakwan Center",
         "logo": "/assets/catering_management/images/logo.png",
-        "route": "/desk/catering-management",
+        "route": "/app/catering_management",
     }
 ]
 
