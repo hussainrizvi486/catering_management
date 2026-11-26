@@ -315,6 +315,6 @@ before_request = ["catering_management.utils.before_request"]
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
-boot_session = [
-    "catering_management.spc_app_visibility.show_only_sajid_app"
-]
+# boot_session = [
+#    "catering_management.spc_app_visibility.show_only_sajid_app"
+#]
