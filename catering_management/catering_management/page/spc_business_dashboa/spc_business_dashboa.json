@@ -1,0 +1,30 @@
+{
+ "content": null,
+ "creation": "2026-11-24 22:10:40.990581",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 1,
+ "modified": "2026-11-26 16:07:14.964301",
+ "modified_by": "Administrator",
+ "module": "Catering Management",
+ "name": "spc-business-dashboa",
+ "owner": "Administrator",
+ "page_name": "spc-business-dashboa",
+ "roles": [
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "Sales Master Manager"
+  },
+  {
+   "role": "Sales User"
+  }
+ ],
+ "script": null,
+ "shared_page": 0,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "type": ""
+}

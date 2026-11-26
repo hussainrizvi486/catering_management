@@ -1,0 +1,167 @@
+/*
+ * Sajid Pakwan Centre – client brand theme for ERPNext / Frappe v16
+ * Derived from the supplied client design: Royal Blue #23308F,
+ * Degh Red #D7262F, and White #FFFFFF.
+ *
+ * FULL REPLACEMENT for the previous sajid_theme.css.
+ * Use Frappe's native Light or Dark appearance. Do not stack old CSS.
+ * Never globally force text colors on buttons, badges, reports or inputs:
+ * Frappe manages those component-specific contrasts itself.
+ */
+
+/* ------------------------------------------------------------------
+   1. Dark appearance: navy surfaces + readable native controls
+   ------------------------------------------------------------------ */
+[data-theme="dark"] {
+    --surface-base: #10182f;
+    --surface-sidebar: #182461;
+    --surface-elevation-1: #172241;
+    --surface-elevation-2: #1d2b50;
+    --surface-elevation-3: #28365f;
+    --surface-gray-1: #1a2747;
+    --surface-gray-2: #223153;
+    --surface-gray-3: #2b3c63;
+    --surface-gray-4: #354976;
+
+    /* Older Frappe widgets and application surfaces */
+    --bg-color: #10182f;
+    --fg-color: #172241;
+    --card-bg: #19274a;
+    --navbar-bg: #172153;
+    --popover-bg: #1c294a;
+    --modal-bg: #1c294a;
+    --control-bg: #253557;
+    --control-bg-on-gray: #2b3c61;
+    --fg-hover-color: #2a3b60;
+    --btn-default-bg: #253557;
+    --btn-default-hover-bg: #30446c;
+    --highlight-color: #33436a;
+
+    /* Clear, readable foregrounds */
+    --ink-gray-6: #b8c8e6;
+    --ink-gray-7: #d6e0f5;
+    --ink-gray-8: #f0f4ff;
+    --ink-gray-9: #ffffff;
+    --text-color: #edf2ff;
+    --heading-color: #ffffff;
+    --text-muted: #b8c8e6;
+    --text-light: #bbcae7;
+
+    /* Fine borders, not heavy grid/table outlines */
+    --outline-gray-1: #354568;
+    --outline-gray-2: #46577a;
+    --border-color: #354568;
+    --dark-border-color: #46577a;
+    --table-border-color: #354568;
+
+    /* Client branding */
+    --primary: #e13a44;
+    --primary-color: #e13a44;
+    --brand-color: #e13a44;
+    --btn-primary: #bd2630;
+    --btn-primary-color: #ffffff;
+    --sidebar-hover-color: #35449a;
+    --sidebar-active-color: #3549aa;
+    --sidebar-select-color: #3549aa;
+    --focus-default: 0 0 0 2px rgba(215, 38, 47, 0.35);
+}
+
+/* ------------------------------------------------------------------
+   2. Native light appearance: light pages, client brand as accent
+   ------------------------------------------------------------------ */
+[data-theme="light"] {
+    --primary: #23308f;
+    --primary-color: #23308f;
+    --brand-color: #23308f;
+    --btn-primary: #23308f;
+    --btn-primary-color: #ffffff;
+    --focus-default: 0 0 0 2px rgba(35, 48, 143, 0.24);
+}
+
+/* ------------------------------------------------------------------
+   3. Frappe v16 dock/sidebar only: royal-blue background, white text
+      (works in either native appearance)
+   ------------------------------------------------------------------ */
+.body-sidebar-container {
+    --surface-sidebar: #23308f;
+    --surface-menu-bar: #23308f;
+    --sidebar-hover-color: #3546a5;
+    --sidebar-active-color: #3c4daf;
+    --sidebar-select-color: #3c4daf;
+    --ink-gray-6: #d7def8;
+    --ink-gray-7: #eef1ff;
+    --ink-gray-8: #ffffff;
+    --text-color: #ffffff;
+    --text-muted: #d7def8;
+    color: #ffffff;
+}
+
+.body-sidebar-container,
+.body-sidebar,
+.body-sidebar-top,
+.body-sidebar-cards,
+.body-sidebar-bottom,
+.standard-items-band {
+    background-color: #23308f;
+    border-color: #4452a0;
+}
+
+.body-sidebar-container .item-anchor,
+.body-sidebar-container .sidebar-item-label,
+.body-sidebar-container .avatar-name-email,
+.body-sidebar-container .shell-header,
+.body-sidebar-container .shell-header * {
+    color: #ffffff;
+}
+
+.body-sidebar-container .item-anchor {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.body-sidebar-container .active-sidebar,
+.body-sidebar-container .sidebar-item:hover {
+    background-color: #3546a5;
+    border-radius: 8px;
+}
+
+/* Page navbar: respect the native Light/Dark text pairing. */
+[data-theme="dark"] .navbar {
+    background-color: #172153;
+    border-bottom: 1px solid #354568;
+}
+[data-theme="light"] .navbar {
+    border-bottom: 1px solid #e0e4f2;
+}
+
+/* ------------------------------------------------------------------
+   4. Shared report filters: placeholder labels must be readable
+      in General Ledger, Balance Sheet, Trial Balance and other reports
+   ------------------------------------------------------------------ */
+[data-theme="dark"] .page-form {
+    --ink-gray-4: #bdc9ec;
+    --ink-gray-5: #d0daf6;
+    --text-muted: #ced9fb;
+    --text-light: #ced9fb;
+}
+
+[data-theme="dark"] .page-form input::placeholder,
+[data-theme="dark"] .page-form textarea::placeholder {
+    color: #ced9fb !important;
+    opacity: 1 !important;
+}
+
+[data-theme="dark"] .page-form .control-input .placeholder,
+[data-theme="dark"] .page-form .control-input .select2-selection__placeholder,
+[data-theme="dark"] .page-form .control-input .multiselect-placeholder,
+[data-theme="dark"] .page-form .control-input .empty-value {
+    color: #ced9fb !important;
+    opacity: 1 !important;
+}
+
+/* No global .btn, .indicator-pill, .dropdown-menu, .datatable, th,
+   input, or universal (*) color overrides. These caused unreadable
+   controls in earlier versions of the theme. */
+
+/* Larger Sidebar Fonts */
+

@@ -11,6 +11,8 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
+app_logo_url = "/assets/catering_management/images/logo.png"
+
 # add_to_apps_screen = [
 # 	{
 # 		"name": "catering_management",
@@ -20,6 +22,14 @@ app_license = "mit"
 # 		"has_permission": "catering_management.api.permission.has_app_permission",
 # 	}
 # ]
+add_to_apps_screen = [
+    {
+        "name": "catering_management",
+        "title": "Sajid Pakwan Center",
+        "logo": "/assets/catering_management/images/logo.png",
+        "route": "/desk/catering-management",
+    }
+]
 
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to
@@ -34,7 +44,7 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/catering_management/css/catering_management.css"
+app_include_css = ["/assets/catering_management/css/sajid_theme.css"]
 # app_include_js = "/assets/catering_management/js/catering_management.js"
 
 # include js, css files in header of web template
@@ -96,9 +106,26 @@ app_license = "mit"
 # --------
 
 fixtures = [
-	{"dt": "Workspace", "filters": [["name", "=", "Sajid Pakwan Center"]]},
+	{"dt": "Custom Field", "filters": [["name", "in", [
+		"Sales Order-custom_delivery_address",
+		"Sales Order-custom_delivery_time",
+		"Address-custom_is_your_company_address",
+		"Contact-custom_is_billing_contact",
+	]]]},
+	{"dt": "Letter Head", "filters": [["name", "in", ["SPC"]]]},
+	{"dt": "Print Format", "filters": [["name", "in", [
+		"SPC Sales Order", "SPC Sales Invoice", "SPC Purchase Order",
+		"SPC Purchase Invoice", "SPC Payment Entry",
+	]]]},
+	{"dt": "Property Setter", "filters": [["doc_type", "in", ["Sales Order", "Address", "Contact"]]]},
+	{"dt": "Client Script", "filters": [["dt", "=", "Sales Order"]]},
+	{"dt": "Workspace", "filters": [["name", "in", ["Sajid Pakwan Center", "Flow"]]]},
 	{"dt": "Workspace Sidebar", "filters": [["name", "=", "Sajid Pakwan Center"]]},
 	{"dt": "Desktop Icon", "filters": [["name", "=", "Sajid Pakwan Center"]]},
+	{"dt": "Custom DocPerm", "filters": [["parent", "in", [
+		"Sales Order", "Sales Invoice", "Delivery Note",
+		"Purchase Order", "Purchase Invoice", "Payment Entry",
+	]]]},
 ]
 
 # Installation
@@ -288,3 +315,6 @@ before_request = ["catering_management.utils.before_request"]
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+boot_session = [
+    "catering_management.spc_app_visibility.show_only_sajid_app"
+]
